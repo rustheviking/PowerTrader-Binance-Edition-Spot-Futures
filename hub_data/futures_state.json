@@ -1,0 +1,37 @@
+{
+  "BTC": {
+    "in_trade": true,
+    "entry_price": 74458.9,
+    "avg_entry": 77016.5,
+    "total_margin": 5802.59572602,
+    "leverage": 1,
+    "dca_index": 1,
+    "dca_add_times": [
+      1776468506.6939971
+    ],
+    "trail_low": 74369.39257246,
+    "has_dca": true
+  },
+  "BNB": {
+    "in_trade": false,
+    "entry_price": 0.0,
+    "avg_entry": 0.0,
+    "total_margin": 0.0,
+    "leverage": 1,
+    "dca_index": 0,
+    "dca_add_times": [],
+    "trail_low": 0.0,
+    "has_dca": false
+  },
+  "ETH": {
+    "in_trade": true,
+    "entry_price": 2380.487202797,
+    "avg_entry": 2380.487202797,
+    "total_margin": 340.43,
+    "leverage": 1,
+    "dca_index": 0,
+    "dca_add_times": [],
+    "trail_low": 2377.10284884,
+    "has_dca": false
+  }
+}
